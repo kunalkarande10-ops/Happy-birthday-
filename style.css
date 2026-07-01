@@ -1,0 +1,309 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(
+135deg,
+#ffe6f2,
+#fff5f9,
+#ffeef8
+);
+overflow:hidden;
+color:#444;
+}
+
+/* Pages */
+
+.page{
+display:none;
+height:100vh;
+width:100%;
+padding:25px;
+text-align:center;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+animation:fadeIn 0.8s ease;
+overflow-y:auto;
+}
+
+.active{
+display:flex;
+}
+
+/* Headings */
+
+h1{
+font-size:3rem;
+color:#ff4d88;
+margin-bottom:15px;
+text-shadow:0 0 15px rgba(255,77,136,0.4);
+}
+
+h2{
+color:#ff6699;
+margin-bottom:20px;
+}
+
+p{
+max-width:750px;
+line-height:1.8;
+}
+
+/* Buttons */
+
+button{
+padding:14px 30px;
+border:none;
+border-radius:40px;
+background:#ff66a3;
+color:white;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+margin-top:25px;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+box-shadow:0 8px 25px rgba(255,102,163,.4);
+}
+
+/* Flower */
+
+.flower{
+font-size:80px;
+animation:floatFlower 3s infinite ease-in-out;
+}
+
+@keyframes floatFlower{
+50%{
+transform:translateY(-15px);
+}
+}
+
+/* Gallery */
+
+.gallery{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+margin:20px 0;
+}
+
+.gallery img{
+width:240px;
+height:320px;
+object-fit:cover;
+border-radius:20px;
+border:4px solid white;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* Story Book */
+
+.story-book{
+background:white;
+padding:30px;
+border-radius:25px;
+max-width:700px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+/* Gift Boxes */
+
+.gift-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.gift-box{
+width:140px;
+height:140px;
+border-radius:25px;
+background:linear-gradient(
+45deg,
+#ff99c8,
+#ff66a3
+);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:55px;
+cursor:pointer;
+box-shadow:0 10px 25px rgba(255,102,163,.4);
+transition:.4s;
+animation:giftFloat 2s infinite ease-in-out;
+}
+
+.gift-box:hover{
+transform:scale(1.08);
+}
+
+@keyframes giftFloat{
+50%{
+transform:translateY(-12px);
+}
+}
+
+/* Letter */
+
+.letter{
+background:white;
+padding:35px;
+max-width:750px;
+border-radius:25px;
+box-shadow:0 10px 35px rgba(0,0,0,.12);
+text-align:left;
+}
+
+/* Reasons */
+
+.reasons{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.reason-card{
+width:260px;
+padding:20px;
+background:white;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.4s;
+cursor:pointer;
+}
+
+.reason-card:hover{
+transform:translateY(-10px);
+}
+
+/* Music */
+
+audio{
+margin-top:20px;
+width:300px;
+}
+
+/* Finale */
+
+.finale{
+background:white;
+padding:35px;
+border-radius:30px;
+max-width:750px;
+box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+.finale h1{
+font-size:2.5rem;
+}
+
+/* Music Button */
+
+#musicBtn{
+position:fixed;
+top:15px;
+right:15px;
+z-index:1000;
+}
+
+/* Balloons */
+
+.balloon{
+position:absolute;
+font-size:45px;
+animation:balloonUp linear infinite;
+opacity:.9;
+}
+
+@keyframes balloonUp{
+0%{
+transform:translateY(100vh);
+}
+100%{
+transform:translateY(-120vh);
+}
+}
+
+/* Rabbits */
+
+.rabbit{
+position:absolute;
+font-size:35px;
+animation:rabbitHop 6s infinite;
+}
+
+@keyframes rabbitHop{
+
+0%{
+transform:translateX(-50px);
+}
+
+50%{
+transform:
+translateX(50vw)
+translateY(-20px);
+}
+
+100%{
+transform:
+translateX(100vw);
+}
+
+}
+
+/* Fade */
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(25px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+h1{
+font-size:2.2rem;
+}
+
+.gallery img{
+width:180px;
+height:240px;
+}
+
+.reason-card{
+width:90%;
+}
+
+.gift-box{
+width:120px;
+height:120px;
+}
+
+}
